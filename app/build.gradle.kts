@@ -91,9 +91,9 @@ android {
     signingConfigs {
         create("release") {
             storeFile = file("../TypeQ25-release-key.jks")
-            storePassword = "typeq25pass"
+            storePassword = "123456"
             keyAlias = "typeq25-key"
-            keyPassword = "typeq25pass"
+            keyPassword = "123456"
         }
     }
 
